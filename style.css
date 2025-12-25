@@ -1,0 +1,95 @@
+body {
+background: url(night-view-7943221_1280.jpg) no-repeat center center fixed;
+background-size: cover;
+font-family: Arial, sans-serif;
+margin: 0;
+padding: 0;
+}
+
+main {
+text-align: center;
+margin-top: 40px;
+}
+
+
+h1 {
+    color: white;
+margin: 0;
+font-size: 2rem;
+}
+
+
+p {
+color:white;
+margin: 0;
+padding-left: 70px;
+
+font-size: 1.3em;
+}
+
+
+form {
+background:transparent;
+max-width: 350px;
+margin: 40px auto;
+padding: 30px 25px;
+border-radius: 10px;
+box-shadow: 0 2px 12px white;
+}
+
+
+label {
+display: block;
+margin-bottom: 8px;
+color:white;
+font-weight: 500;
+}
+
+
+input[type="text"], input[type="password"] {
+width: 100%;
+padding: 8px 10px;
+margin-bottom: 18px;
+border: 1px solid #dfe6e9;
+border-radius: 10px;
+font-size: 1em;
+box-sizing: border-box;
+background: none;
+
+}
+
+
+button {
+width: 100%;
+padding: 8px;
+background:none;
+color: #fff;
+border: none;
+outline:none ;
+border-radius: 5px;
+font-size: 1.5em;
+cursor: pointer;
+margin: 13px 0px;
+border-bottom: 1px solid hsl(39, 100%, 50%);
+border-top: 1px solid hsl(39, 100%, 50%);;
+}
+
+
+ .header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;   
+    margin-top: 20px;
+}
+
+
+.header .logo {
+    width: 80px;       
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+
+
